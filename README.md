@@ -1,14 +1,5 @@
 # Udemy Clone – Django Web Application
 
-## Team Members
-| Name | Roll Number | GitHub |
-|------|-------------|--------|
-| _[name]_ | _[roll number]_ | [@bansalmannatbansal](https://github.com/bansalmannatbansal) |
-| _[name]_ | _[roll number]_ | [@Kartikeyajhalani](https://github.com/Kartikeyajhalani) |
-| Ayush Vishnoi | _[roll number]_ | |
-
-**Section:** _[your section]_
-
 ## Project Objective
 To build a multi-page website with Django that uses URL routing, views, templates with
 inheritance, static files and form handling. All pages are connected through navigation,
@@ -71,7 +62,7 @@ Every page ──(logo or "Home" link)──► Home
 
 ## Django Project Structure
 ```
-Udemy_Clone/
+Udemy clone/
 ├── manage.py
 ├── requirements.txt
 ├── README.md
@@ -110,9 +101,8 @@ Udemy_Clone/
 
 ## How to Run the Project
 ```bash
-# 1. Clone the repository and go into the project folder
-git clone https://github.com/bansalmannatbansal/Udemy_Clone.git
-cd Udemy_Clone
+# 1. Go to the project folder
+cd "Udemy clone"
 
 # 2. Create and activate a virtual environment
 python3 -m venv venv
