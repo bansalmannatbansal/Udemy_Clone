@@ -130,6 +130,30 @@ The fallback value is only for running locally. To set your own key:
 export DJANGO_SECRET_KEY="any-long-random-text"      # Windows: set DJANGO_SECRET_KEY=any-long-random-text
 ```
 
+## Screenshots
+
+### Home Page
+![Home page – hero banner and top categories](screenshots/01-home-hero.png)
+![Home page – featured courses and trusted-by strip](screenshots/02-home-featured-courses.png)
+![Home page – learner testimonials](screenshots/03-home-testimonials.png)
+![Home page – career paths and popular skills](screenshots/04-home-career-paths.png)
+![Home page – footer](screenshots/05-home-footer.png)
+
+### Courses Page
+![Courses page – all courses with category filters](screenshots/06-courses.png)
+![Courses page – footer](screenshots/07-courses-footer.png)
+
+### Pricing Page
+![Pricing page – choose a plan for success](screenshots/08-pricing.png)
+![Pricing page – plan features](screenshots/09-pricing-plans.png)
+![Pricing page – footer](screenshots/10-pricing-footer.png)
+
+### Login Page
+![Login page](screenshots/11-login.png)
+
+### Sign Up Page
+![Sign up page](screenshots/12-signup.png)
+
 ## Known Limitations / Future Improvements
 - Pricing plans are display-only; subscriptions and payments are not implemented.
 - Enrolling in courses, payments, video lectures and a shopping cart are not implemented.
